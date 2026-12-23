@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+.memory/
+runs/
+logs/
+.cache/
+.pytest_cache/
+__pycache__/
+tests/
+evals/

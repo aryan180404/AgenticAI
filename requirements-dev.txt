@@ -1,0 +1,4 @@
+# Only for testing on your own computer. Vercel installs requirements.txt alone.
+-r requirements.txt
+pytest==9.2.0
+playwright==1.66.1   # only for tests/web/browser_check.py

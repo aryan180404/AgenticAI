@@ -1,0 +1,1721 @@
+[
+ {
+  "seq": 1,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:03.631539+00:00",
+  "kind": "run_started",
+  "step": null,
+  "attempt": 1,
+  "message": "Simulated run started. No real model is used.",
+  "data": {
+   "idea": "I want to build an app that helps college students find internships"
+  },
+  "simulated": true
+ },
+ {
+  "seq": 2,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:03.645638+00:00",
+  "kind": "step_started",
+  "step": "input_guard",
+  "attempt": 1,
+  "message": "Input filter started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 3,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:03.649025+00:00",
+  "kind": "step_finished",
+  "step": "input_guard",
+  "attempt": 1,
+  "message": "The idea passed the input filter.",
+  "data": {
+   "output": {
+    "accepted": true,
+    "idea": "I want to build an app that helps college students find internships"
+   },
+   "seconds": 0,
+   "model_calls": 0,
+   "tokens": null
+  },
+  "simulated": true
+ },
+ {
+  "seq": 4,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:03.650326+00:00",
+  "kind": "step_started",
+  "step": "product_manager_brief",
+  "attempt": 1,
+  "message": "Product Manager: brief started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 5,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.296959+00:00",
+  "kind": "step_finished",
+  "step": "product_manager_brief",
+  "attempt": 1,
+  "message": "Product Manager: brief finished.",
+  "data": {
+   "output": {
+    "objective": "Simulated example: turn this idea into a small first release. Idea: I want to build an app that helps college students find internships",
+    "target_user": "Simulated example: the people named in the idea, trying it for the first time.",
+    "scope": [
+     "Simulated example: sign up and profile",
+     "Simulated example: search and matching",
+     "Simulated example: saving and tracking"
+    ],
+    "non_goals": [
+     "Simulated example: payments in the first release"
+    ],
+    "success_measures": [
+     "Simulated example: share of new users who finish the main task in the first week"
+    ],
+    "user_search_queries": [
+     "I want to build an app that helps college students find internships user problems",
+     "I want to build an app that helps college students find internships user survey"
+    ],
+    "competitor_search_queries": [
+     "I want to build an app that helps college students find internships alternatives",
+     "I want to build an app that helps college students find internships existing apps"
+    ]
+   },
+   "seconds": 0.65,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "product_manager_brief",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 6,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.299539+00:00",
+  "kind": "step_started",
+  "step": "user_research",
+  "attempt": 1,
+  "message": "User Research started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 7,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.301394+00:00",
+  "kind": "step_started",
+  "step": "competitor_analysis",
+  "attempt": 1,
+  "message": "Competitor Analysis started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 8,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.909853+00:00",
+  "kind": "step_finished",
+  "step": "user_research",
+  "attempt": 1,
+  "message": "User Research finished.",
+  "data": {
+   "output": {
+    "findings": [
+     {
+      "statement": "Simulated example finding: people lose track of options spread over many places.",
+      "evidence": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "statement": "Simulated example finding: people want to know whether an option suits them before applying.",
+      "evidence": [
+       "S3"
+      ]
+     },
+     {
+      "statement": "Simulated example assumption: most people will use a telephone first.",
+      "evidence": []
+     }
+    ],
+    "open_questions": [
+     "Simulated example: how often would people return each week?"
+    ],
+    "sources": [
+     {
+      "id": "S1",
+      "title": "Simulated example source 1",
+      "url": "https://example.com/simulated/ad90e9a7/1",
+      "excerpt": "Simulated example excerpt 1. This is not a real web page."
+     },
+     {
+      "id": "S2",
+      "title": "Simulated example source 2",
+      "url": "https://example.com/simulated/ad90e9a7/2",
+      "excerpt": "Simulated example excerpt 2. This is not a real web page."
+     },
+     {
+      "id": "S3",
+      "title": "Simulated example source 3",
+      "url": "https://example.com/simulated/ad90e9a7/3",
+      "excerpt": "Simulated example excerpt 3. This is not a real web page."
+     },
+     {
+      "id": "S4",
+      "title": "Simulated example source 1",
+      "url": "https://example.com/simulated/963b456d/1",
+      "excerpt": "Simulated example excerpt 1. This is not a real web page."
+     },
+     {
+      "id": "S5",
+      "title": "Simulated example source 2",
+      "url": "https://example.com/simulated/963b456d/2",
+      "excerpt": "Simulated example excerpt 2. This is not a real web page."
+     },
+     {
+      "id": "S6",
+      "title": "Simulated example source 3",
+      "url": "https://example.com/simulated/963b456d/3",
+      "excerpt": "Simulated example excerpt 3. This is not a real web page."
+     }
+    ]
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "user_research",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 9,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.910486+00:00",
+  "kind": "step_finished",
+  "step": "competitor_analysis",
+  "attempt": 1,
+  "message": "Competitor Analysis finished.",
+  "data": {
+   "output": {
+    "competitors": [
+     {
+      "name": "Example Competitor A (simulated, not a real company)",
+      "offering": "Simulated example: a general listing site.",
+      "strengths": [
+       "Simulated example: many listings"
+      ],
+      "gaps": [
+       "Simulated example: weak matching"
+      ],
+      "evidence": [
+       "S11"
+      ]
+     },
+     {
+      "name": "Example Competitor B (simulated, not a real company)",
+      "offering": "Simulated example: a community message board.",
+      "strengths": [
+       "Simulated example: trusted by its members"
+      ],
+      "gaps": [
+       "Simulated example: no tracking"
+      ],
+      "evidence": [
+       "S12"
+      ]
+     }
+    ],
+    "opportunities": [
+     {
+      "statement": "Simulated example: combine matching with tracking.",
+      "evidence": [
+       "S11"
+      ]
+     }
+    ],
+    "sources": [
+     {
+      "id": "S11",
+      "title": "Simulated example source 1",
+      "url": "https://example.com/simulated/149f1149/1",
+      "excerpt": "Simulated example excerpt 1. This is not a real web page."
+     },
+     {
+      "id": "S12",
+      "title": "Simulated example source 2",
+      "url": "https://example.com/simulated/149f1149/2",
+      "excerpt": "Simulated example excerpt 2. This is not a real web page."
+     },
+     {
+      "id": "S13",
+      "title": "Simulated example source 3",
+      "url": "https://example.com/simulated/149f1149/3",
+      "excerpt": "Simulated example excerpt 3. This is not a real web page."
+     },
+     {
+      "id": "S14",
+      "title": "Simulated example source 1",
+      "url": "https://example.com/simulated/3ed66cf7/1",
+      "excerpt": "Simulated example excerpt 1. This is not a real web page."
+     },
+     {
+      "id": "S15",
+      "title": "Simulated example source 2",
+      "url": "https://example.com/simulated/3ed66cf7/2",
+      "excerpt": "Simulated example excerpt 2. This is not a real web page."
+     },
+     {
+      "id": "S16",
+      "title": "Simulated example source 3",
+      "url": "https://example.com/simulated/3ed66cf7/3",
+      "excerpt": "Simulated example excerpt 3. This is not a real web page."
+     }
+    ]
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "competitor_analysis",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 10,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:04.912877+00:00",
+  "kind": "step_started",
+  "step": "product_manager_requirements",
+  "attempt": 1,
+  "message": "Product Manager: requirements started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 11,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:05.518134+00:00",
+  "kind": "step_finished",
+  "step": "product_manager_requirements",
+  "attempt": 1,
+  "message": "Product Manager: requirements finished.",
+  "data": {
+   "output": {
+    "requirements": [
+     {
+      "id": "R1",
+      "title": "Create a profile",
+      "description": "Simulated example: The user records skills and interests.",
+      "evidence": [
+       "S3"
+      ]
+     },
+     {
+      "id": "R2",
+      "title": "Find matching options",
+      "description": "Simulated example: Options are listed in order of fit with the profile.",
+      "evidence": [
+       "S1",
+       "S2"
+      ]
+     },
+     {
+      "id": "R3",
+      "title": "Explain each match",
+      "description": "Simulated example: Each option shows why it was suggested.",
+      "evidence": [
+       "S3"
+      ]
+     },
+     {
+      "id": "R4",
+      "title": "Track progress",
+      "description": "Simulated example: The user marks what they saved and applied to.",
+      "evidence": []
+     }
+    ]
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "product_manager_requirements",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 12,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:05.519797+00:00",
+  "kind": "step_started",
+  "step": "user_experience",
+  "attempt": 1,
+  "message": "User Experience started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 13,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:05.520542+00:00",
+  "kind": "step_started",
+  "step": "technical_architect",
+  "attempt": 1,
+  "message": "Technical Architect started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 14,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:06.126784+00:00",
+  "kind": "step_finished",
+  "step": "user_experience",
+  "attempt": 1,
+  "message": "User Experience finished.",
+  "data": {
+   "output": {
+    "journeys": [
+     {
+      "name": "Simulated example: first visit",
+      "steps": [
+       "Create a profile",
+       "Read the suggested options",
+       "Save one"
+      ]
+     }
+    ],
+    "screens": [
+     {
+      "name": "Screen for R1",
+      "purpose": "Simulated example: supports R1.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R1"
+      ]
+     },
+     {
+      "name": "Screen for R2",
+      "purpose": "Simulated example: supports R2.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R2"
+      ]
+     },
+     {
+      "name": "Screen for R3",
+      "purpose": "Simulated example: supports R3.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R3"
+      ]
+     }
+    ],
+    "requirements_without_screen": []
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "user_experience",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 15,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:06.127359+00:00",
+  "kind": "step_finished",
+  "step": "technical_architect",
+  "attempt": 1,
+  "message": "Technical Architect finished.",
+  "data": {
+   "output": {
+    "components": [
+     {
+      "name": "Web application",
+      "responsibility": "Simulated example: screens and sign in.",
+      "requirement_ids": [
+       "R1",
+       "R2",
+       "R3",
+       "R4"
+      ]
+     },
+     {
+      "name": "Matching service",
+      "responsibility": "Simulated example: orders options by fit.",
+      "requirement_ids": [
+       "R2",
+       "R3"
+      ]
+     }
+    ],
+    "stack": [
+     {
+      "layer": "Front end",
+      "choice": "React",
+      "reason": "Simulated example: widely known."
+     },
+     {
+      "layer": "Back end",
+      "choice": "Python and FastAPI",
+      "reason": "Simulated example: quick to build."
+     },
+     {
+      "layer": "Database",
+      "choice": "PostgreSQL",
+      "reason": "Simulated example: reliable and free."
+     }
+    ],
+    "data_model": [
+     {
+      "name": "User",
+      "fields": [
+       "name",
+       "skills",
+       "interests"
+      ]
+     },
+     {
+      "name": "Option",
+      "fields": [
+       "title",
+       "requirements",
+       "closing date"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "risk": "Simulated example: too few options at launch.",
+      "mitigation": "Start with one city."
+     }
+    ],
+    "efforts": [
+     {
+      "requirement_id": "R1",
+      "person_weeks": 2.0,
+      "depends_on": []
+     },
+     {
+      "requirement_id": "R2",
+      "person_weeks": 3.0,
+      "depends_on": [
+       "R1"
+      ]
+     },
+     {
+      "requirement_id": "R3",
+      "person_weeks": 1.5,
+      "depends_on": [
+       "R2"
+      ]
+     },
+     {
+      "requirement_id": "R4",
+      "person_weeks": 1.0,
+      "depends_on": [
+       "R1"
+      ]
+     }
+    ]
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "technical_architect",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 16,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:06.129115+00:00",
+  "kind": "step_started",
+  "step": "prioritisation",
+  "attempt": 1,
+  "message": "Prioritisation started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 17,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:06.734108+00:00",
+  "kind": "step_finished",
+  "step": "prioritisation",
+  "attempt": 1,
+  "message": "Prioritisation finished.",
+  "data": {
+   "output": {
+    "estimates": [
+     {
+      "requirement_id": "R1",
+      "reach": 800,
+      "impact": 2.0,
+      "confidence": 0.8,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R2",
+      "reach": 700,
+      "impact": 3.0,
+      "confidence": 0.8,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R3",
+      "reach": 600,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R4",
+      "reach": 400,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "reason": "Simulated example: illustrative numbers only."
+     }
+    ],
+    "table": [
+     {
+      "requirement_id": "R1",
+      "title": "Create a profile",
+      "reach": 800,
+      "impact": 2.0,
+      "confidence": 0.8,
+      "effort": 2.0,
+      "score": 640.0,
+      "rank": 1,
+      "phase": 1,
+      "depends_on": []
+     },
+     {
+      "requirement_id": "R2",
+      "title": "Find matching options",
+      "reach": 700,
+      "impact": 3.0,
+      "confidence": 0.8,
+      "effort": 3.0,
+      "score": 560.0,
+      "rank": 2,
+      "phase": 1,
+      "depends_on": [
+       "R1"
+      ]
+     },
+     {
+      "requirement_id": "R3",
+      "title": "Explain each match",
+      "reach": 600,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 200.0,
+      "rank": 3,
+      "phase": 2,
+      "depends_on": [
+       "R2"
+      ]
+     },
+     {
+      "requirement_id": "R4",
+      "title": "Track progress",
+      "reach": 400,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "effort": 1.0,
+      "score": 200.0,
+      "rank": 4,
+      "phase": 3,
+      "depends_on": [
+       "R1"
+      ]
+     }
+    ]
+   },
+   "seconds": 0.6,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "prioritisation",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 18,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:06.735142+00:00",
+  "kind": "step_started",
+  "step": "quality_review",
+  "attempt": 1,
+  "message": "Quality Review started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 19,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.340481+00:00",
+  "kind": "step_finished",
+  "step": "quality_review",
+  "attempt": 1,
+  "message": "Quality Review finished.",
+  "data": {
+   "output": {
+    "issues": [
+     {
+      "severity": "serious",
+      "owner": "user_experience",
+      "problem": "R4 has no screen and no reason for having none.",
+      "requirement_ids": [
+       "R4"
+      ]
+     },
+     {
+      "severity": "minor",
+      "owner": "user_research",
+      "problem": "Simulated example: the assumption about telephone use has not been checked.",
+      "requirement_ids": []
+     }
+    ],
+    "model_review": "done"
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "quality_review",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 20,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.340674+00:00",
+  "kind": "sent_back",
+  "step": "user_experience",
+  "attempt": 1,
+  "message": "Quality Review sent work back to User Experience.",
+  "data": {
+   "issues": [
+    {
+     "severity": "serious",
+     "owner": "user_experience",
+     "problem": "R4 has no screen and no reason for having none.",
+     "requirement_ids": [
+      "R4"
+     ]
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 21,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.342793+00:00",
+  "kind": "step_started",
+  "step": "user_experience",
+  "attempt": 2,
+  "message": "User Experience started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 22,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.343745+00:00",
+  "kind": "step_reused",
+  "step": "technical_architect",
+  "attempt": 2,
+  "message": "Technical Architect kept its earlier result (no model call).",
+  "data": {
+   "output": {
+    "components": [
+     {
+      "name": "Web application",
+      "responsibility": "Simulated example: screens and sign in.",
+      "requirement_ids": [
+       "R1",
+       "R2",
+       "R3",
+       "R4"
+      ]
+     },
+     {
+      "name": "Matching service",
+      "responsibility": "Simulated example: orders options by fit.",
+      "requirement_ids": [
+       "R2",
+       "R3"
+      ]
+     }
+    ],
+    "stack": [
+     {
+      "layer": "Front end",
+      "choice": "React",
+      "reason": "Simulated example: widely known."
+     },
+     {
+      "layer": "Back end",
+      "choice": "Python and FastAPI",
+      "reason": "Simulated example: quick to build."
+     },
+     {
+      "layer": "Database",
+      "choice": "PostgreSQL",
+      "reason": "Simulated example: reliable and free."
+     }
+    ],
+    "data_model": [
+     {
+      "name": "User",
+      "fields": [
+       "name",
+       "skills",
+       "interests"
+      ]
+     },
+     {
+      "name": "Option",
+      "fields": [
+       "title",
+       "requirements",
+       "closing date"
+      ]
+     }
+    ],
+    "risks": [
+     {
+      "risk": "Simulated example: too few options at launch.",
+      "mitigation": "Start with one city."
+     }
+    ],
+    "efforts": [
+     {
+      "requirement_id": "R1",
+      "person_weeks": 2.0,
+      "depends_on": []
+     },
+     {
+      "requirement_id": "R2",
+      "person_weeks": 3.0,
+      "depends_on": [
+       "R1"
+      ]
+     },
+     {
+      "requirement_id": "R3",
+      "person_weeks": 1.5,
+      "depends_on": [
+       "R2"
+      ]
+     },
+     {
+      "requirement_id": "R4",
+      "person_weeks": 1.0,
+      "depends_on": [
+       "R1"
+      ]
+     }
+    ]
+   }
+  },
+  "simulated": true
+ },
+ {
+  "seq": 23,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.950281+00:00",
+  "kind": "step_finished",
+  "step": "user_experience",
+  "attempt": 2,
+  "message": "User Experience finished.",
+  "data": {
+   "output": {
+    "journeys": [
+     {
+      "name": "Simulated example: first visit",
+      "steps": [
+       "Create a profile",
+       "Read the suggested options",
+       "Save one"
+      ]
+     }
+    ],
+    "screens": [
+     {
+      "name": "Screen for R1",
+      "purpose": "Simulated example: supports R1.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R1"
+      ]
+     },
+     {
+      "name": "Screen for R2",
+      "purpose": "Simulated example: supports R2.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R2"
+      ]
+     },
+     {
+      "name": "Screen for R3",
+      "purpose": "Simulated example: supports R3.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R3"
+      ]
+     },
+     {
+      "name": "Screen for R4",
+      "purpose": "Simulated example: supports R4.",
+      "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+      "requirement_ids": [
+       "R4"
+      ]
+     }
+    ],
+    "requirements_without_screen": []
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "user_experience",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 24,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:07.951953+00:00",
+  "kind": "step_started",
+  "step": "prioritisation",
+  "attempt": 2,
+  "message": "Prioritisation started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 25,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:08.559061+00:00",
+  "kind": "step_finished",
+  "step": "prioritisation",
+  "attempt": 2,
+  "message": "Prioritisation finished.",
+  "data": {
+   "output": {
+    "estimates": [
+     {
+      "requirement_id": "R1",
+      "reach": 800,
+      "impact": 2.0,
+      "confidence": 0.8,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R2",
+      "reach": 700,
+      "impact": 3.0,
+      "confidence": 0.8,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R3",
+      "reach": 600,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "reason": "Simulated example: illustrative numbers only."
+     },
+     {
+      "requirement_id": "R4",
+      "reach": 400,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "reason": "Simulated example: illustrative numbers only."
+     }
+    ],
+    "table": [
+     {
+      "requirement_id": "R1",
+      "title": "Create a profile",
+      "reach": 800,
+      "impact": 2.0,
+      "confidence": 0.8,
+      "effort": 2.0,
+      "score": 640.0,
+      "rank": 1,
+      "phase": 1,
+      "depends_on": []
+     },
+     {
+      "requirement_id": "R2",
+      "title": "Find matching options",
+      "reach": 700,
+      "impact": 3.0,
+      "confidence": 0.8,
+      "effort": 3.0,
+      "score": 560.0,
+      "rank": 2,
+      "phase": 1,
+      "depends_on": [
+       "R1"
+      ]
+     },
+     {
+      "requirement_id": "R3",
+      "title": "Explain each match",
+      "reach": 600,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "effort": 1.5,
+      "score": 200.0,
+      "rank": 3,
+      "phase": 2,
+      "depends_on": [
+       "R2"
+      ]
+     },
+     {
+      "requirement_id": "R4",
+      "title": "Track progress",
+      "reach": 400,
+      "impact": 1.0,
+      "confidence": 0.5,
+      "effort": 1.0,
+      "score": 200.0,
+      "rank": 4,
+      "phase": 3,
+      "depends_on": [
+       "R1"
+      ]
+     }
+    ]
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "prioritisation",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 26,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:08.561154+00:00",
+  "kind": "step_started",
+  "step": "quality_review",
+  "attempt": 2,
+  "message": "Quality Review started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 27,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:09.167977+00:00",
+  "kind": "step_finished",
+  "step": "quality_review",
+  "attempt": 2,
+  "message": "Quality Review finished.",
+  "data": {
+   "output": {
+    "issues": [
+     {
+      "severity": "minor",
+      "owner": "user_research",
+      "problem": "Simulated example: the assumption about telephone use has not been checked.",
+      "requirement_ids": []
+     }
+    ],
+    "model_review": "done"
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "quality_review",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 28,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:09.173140+00:00",
+  "kind": "step_started",
+  "step": "plan_writer",
+  "attempt": 1,
+  "message": "Plan Writer started.",
+  "data": {},
+  "simulated": true
+ },
+ {
+  "seq": 29,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:09.780714+00:00",
+  "kind": "step_finished",
+  "step": "plan_writer",
+  "attempt": 1,
+  "message": "Plan Writer finished.",
+  "data": {
+   "output": {
+    "executive_summary": "Simulated example. This plan was produced without a real model, to show how the team works. Idea: I want to build an app that helps college students find internships",
+    "next_steps": [
+     "Simulated example: interview five possible users.",
+     "Simulated example: build the first phase."
+    ],
+    "written_by": "model"
+   },
+   "seconds": 0.61,
+   "model_calls": 1,
+   "tokens": null,
+   "trace": [
+    {
+     "kind": "model_call",
+     "step": "plan_writer",
+     "model": "gemini-3.5-flash-lite",
+     "attempt": 1,
+     "seconds": 0.6,
+     "status": "ok",
+     "tokens": null
+    }
+   ]
+  },
+  "simulated": true
+ },
+ {
+  "seq": 30,
+  "run_id": "20261222-131303-7499d2",
+  "time": "2026-12-22T07:43:09.782913+00:00",
+  "kind": "run_finished",
+  "step": null,
+  "attempt": 1,
+  "message": "The development plan is ready.",
+  "data": {
+   "plan_markdown": "# Development plan: I want to build an app that helps college students find internships\n\n> **Simulated example.** No real model or web search was used. Every company, source and number below is made up to show how the pipeline works.\n\n## Executive summary\n\nSimulated example. This plan was produced without a real model, to show how the team works. Idea: I want to build an app that helps college students find internships\n\n## Product brief\n\n**Objective:** Simulated example: turn this idea into a small first release. Idea: I want to build an app that helps college students find internships\n\n**Target user:** Simulated example: the people named in the idea, trying it for the first time.\n\n**In scope**\n\n- Simulated example: sign up and profile\n- Simulated example: search and matching\n- Simulated example: saving and tracking\n\n**Out of scope**\n\n- Simulated example: payments in the first release\n\n**Success measures**\n\n- Simulated example: share of new users who finish the main task in the first week\n\n## User research\n\n- Simulated example finding: people lose track of options spread over many places. _(source cited (search excerpt): S1, S2)_\n- Simulated example finding: people want to know whether an option suits them before applying. _(source cited (search excerpt): S3)_\n- Simulated example assumption: most people will use a telephone first. _(assumption)_\n\n**Open questions**\n\n- Simulated example: how often would people return each week?\n\n## Competitors\n\n### Example Competitor A (simulated, not a real company)\n\nSimulated example: a general listing site. _(source cited (search excerpt): S11)_\n\n- Strengths: Simulated example: many listings\n- Gaps: Simulated example: weak matching\n\n### Example Competitor B (simulated, not a real company)\n\nSimulated example: a community message board. _(source cited (search excerpt): S12)_\n\n- Strengths: Simulated example: trusted by its members\n- Gaps: Simulated example: no tracking\n\n**Opportunities**\n\n- Simulated example: combine matching with tracking. _(source cited (search excerpt): S11)_\n\n## Requirements\n\n- **R1 Create a profile**: Simulated example: The user records skills and interests. _(source cited (search excerpt): S3)_\n- **R2 Find matching options**: Simulated example: Options are listed in order of fit with the profile. _(source cited (search excerpt): S1, S2)_\n- **R3 Explain each match**: Simulated example: Each option shows why it was suggested. _(source cited (search excerpt): S3)_\n- **R4 Track progress**: Simulated example: The user marks what they saved and applied to. _(assumption)_\n\n## Priorities\n\nScore = reach x impact x confidence / effort. Reach, impact and confidence are estimates made by the model, not measurements. Effort is the Technical Architect's estimate in person-weeks, also made by the model. A requirement is never released after something that depends on it.\n\n| Phase | Requirement | Reach (model estimate) | Impact (model estimate) | Confidence (model estimate) | Effort | Score | Depends on |\n|---|---|---|---|---|---|---|---|\n| 1 | R1 Create a profile | 800 | 2.0 | 0.8 | 2.0 | 640.0 | nothing |\n| 1 | R2 Find matching options | 700 | 3.0 | 0.8 | 3.0 | 560.0 | R1 |\n| 2 | R3 Explain each match | 600 | 1.0 | 0.5 | 1.5 | 200.0 | R2 |\n| 3 | R4 Track progress | 400 | 1.0 | 0.5 | 1.0 | 200.0 | R1 |\n\n**Reason given for each score**\n\n- R1 (score 640.0): Simulated example: illustrative numbers only.\n- R2 (score 560.0): Simulated example: illustrative numbers only.\n- R3 (score 200.0): Simulated example: illustrative numbers only.\n- R4 (score 200.0): Simulated example: illustrative numbers only.\n\n## User journeys\n\n### Simulated example: first visit\n\n1. Create a profile\n2. Read the suggested options\n3. Save one\n\n## Screens\n\n### Screen for R1\n\nSimulated example: supports R1. (requirements: R1)\n\n```text\n+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+\n```\n\n### Screen for R2\n\nSimulated example: supports R2. (requirements: R2)\n\n```text\n+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+\n```\n\n### Screen for R3\n\nSimulated example: supports R3. (requirements: R3)\n\n```text\n+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+\n```\n\n### Screen for R4\n\nSimulated example: supports R4. (requirements: R4)\n\n```text\n+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+\n```\n\n## Architecture\n\n**Components**\n\n- **Web application**: Simulated example: screens and sign in. (requirements: R1, R2, R3, R4)\n- **Matching service**: Simulated example: orders options by fit. (requirements: R2, R3)\n\n**Technology choices**\n\n- Front end: React. Simulated example: widely known.\n- Back end: Python and FastAPI. Simulated example: quick to build.\n- Database: PostgreSQL. Simulated example: reliable and free.\n\n**Data model**\n\n- User: name, skills, interests\n- Option: title, requirements, closing date\n\n**Risks**\n\n- Simulated example: too few options at launch. Mitigation: Start with one city.\n\n## Unresolved issues\n\n- (minor, user research) Simulated example: the assumption about telephone use has not been checked.\n\n## Next steps\n\n- Simulated example: interview five possible users.\n- Simulated example: build the first phase.\n\n## Sources\n\nAn excerpt is the text the search returned, not the whole page. Open the page before relying on it.\n\n- **S1** Simulated example source 1 <https://example.com/simulated/ad90e9a7/1>\n  > Simulated example excerpt 1. This is not a real web page.\n- **S2** Simulated example source 2 <https://example.com/simulated/ad90e9a7/2>\n  > Simulated example excerpt 2. This is not a real web page.\n- **S3** Simulated example source 3 <https://example.com/simulated/ad90e9a7/3>\n  > Simulated example excerpt 3. This is not a real web page.\n- **S4** Simulated example source 1 <https://example.com/simulated/963b456d/1>\n  > Simulated example excerpt 1. This is not a real web page.\n- **S5** Simulated example source 2 <https://example.com/simulated/963b456d/2>\n  > Simulated example excerpt 2. This is not a real web page.\n- **S6** Simulated example source 3 <https://example.com/simulated/963b456d/3>\n  > Simulated example excerpt 3. This is not a real web page.\n- **S11** Simulated example source 1 <https://example.com/simulated/149f1149/1>\n  > Simulated example excerpt 1. This is not a real web page.\n- **S12** Simulated example source 2 <https://example.com/simulated/149f1149/2>\n  > Simulated example excerpt 2. This is not a real web page.\n- **S13** Simulated example source 3 <https://example.com/simulated/149f1149/3>\n  > Simulated example excerpt 3. This is not a real web page.\n- **S14** Simulated example source 1 <https://example.com/simulated/3ed66cf7/1>\n  > Simulated example excerpt 1. This is not a real web page.\n- **S15** Simulated example source 2 <https://example.com/simulated/3ed66cf7/2>\n  > Simulated example excerpt 2. This is not a real web page.\n- **S16** Simulated example source 3 <https://example.com/simulated/3ed66cf7/3>\n  > Simulated example excerpt 3. This is not a real web page.\n",
+   "unresolved_issues": [
+    {
+     "severity": "minor",
+     "owner": "user_research",
+     "problem": "Simulated example: the assumption about telephone use has not been checked.",
+     "requirement_ids": []
+    }
+   ],
+   "model_calls": 12,
+   "sources": [
+    {
+     "id": "S1",
+     "title": "Simulated example source 1",
+     "url": "https://example.com/simulated/ad90e9a7/1",
+     "excerpt": "Simulated example excerpt 1. This is not a real web page."
+    },
+    {
+     "id": "S2",
+     "title": "Simulated example source 2",
+     "url": "https://example.com/simulated/ad90e9a7/2",
+     "excerpt": "Simulated example excerpt 2. This is not a real web page."
+    },
+    {
+     "id": "S3",
+     "title": "Simulated example source 3",
+     "url": "https://example.com/simulated/ad90e9a7/3",
+     "excerpt": "Simulated example excerpt 3. This is not a real web page."
+    },
+    {
+     "id": "S4",
+     "title": "Simulated example source 1",
+     "url": "https://example.com/simulated/963b456d/1",
+     "excerpt": "Simulated example excerpt 1. This is not a real web page."
+    },
+    {
+     "id": "S5",
+     "title": "Simulated example source 2",
+     "url": "https://example.com/simulated/963b456d/2",
+     "excerpt": "Simulated example excerpt 2. This is not a real web page."
+    },
+    {
+     "id": "S6",
+     "title": "Simulated example source 3",
+     "url": "https://example.com/simulated/963b456d/3",
+     "excerpt": "Simulated example excerpt 3. This is not a real web page."
+    },
+    {
+     "id": "S11",
+     "title": "Simulated example source 1",
+     "url": "https://example.com/simulated/149f1149/1",
+     "excerpt": "Simulated example excerpt 1. This is not a real web page."
+    },
+    {
+     "id": "S12",
+     "title": "Simulated example source 2",
+     "url": "https://example.com/simulated/149f1149/2",
+     "excerpt": "Simulated example excerpt 2. This is not a real web page."
+    },
+    {
+     "id": "S13",
+     "title": "Simulated example source 3",
+     "url": "https://example.com/simulated/149f1149/3",
+     "excerpt": "Simulated example excerpt 3. This is not a real web page."
+    },
+    {
+     "id": "S14",
+     "title": "Simulated example source 1",
+     "url": "https://example.com/simulated/3ed66cf7/1",
+     "excerpt": "Simulated example excerpt 1. This is not a real web page."
+    },
+    {
+     "id": "S15",
+     "title": "Simulated example source 2",
+     "url": "https://example.com/simulated/3ed66cf7/2",
+     "excerpt": "Simulated example excerpt 2. This is not a real web page."
+    },
+    {
+     "id": "S16",
+     "title": "Simulated example source 3",
+     "url": "https://example.com/simulated/3ed66cf7/3",
+     "excerpt": "Simulated example excerpt 3. This is not a real web page."
+    }
+   ],
+   "outputs": {
+    "product_manager_brief": {
+     "objective": "Simulated example: turn this idea into a small first release. Idea: I want to build an app that helps college students find internships",
+     "target_user": "Simulated example: the people named in the idea, trying it for the first time.",
+     "scope": [
+      "Simulated example: sign up and profile",
+      "Simulated example: search and matching",
+      "Simulated example: saving and tracking"
+     ],
+     "non_goals": [
+      "Simulated example: payments in the first release"
+     ],
+     "success_measures": [
+      "Simulated example: share of new users who finish the main task in the first week"
+     ],
+     "user_search_queries": [
+      "I want to build an app that helps college students find internships user problems",
+      "I want to build an app that helps college students find internships user survey"
+     ],
+     "competitor_search_queries": [
+      "I want to build an app that helps college students find internships alternatives",
+      "I want to build an app that helps college students find internships existing apps"
+     ]
+    },
+    "user_research": {
+     "findings": [
+      {
+       "statement": "Simulated example finding: people lose track of options spread over many places.",
+       "evidence": [
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "statement": "Simulated example finding: people want to know whether an option suits them before applying.",
+       "evidence": [
+        "S3"
+       ]
+      },
+      {
+       "statement": "Simulated example assumption: most people will use a telephone first.",
+       "evidence": []
+      }
+     ],
+     "open_questions": [
+      "Simulated example: how often would people return each week?"
+     ],
+     "sources": [
+      {
+       "id": "S1",
+       "title": "Simulated example source 1",
+       "url": "https://example.com/simulated/ad90e9a7/1",
+       "excerpt": "Simulated example excerpt 1. This is not a real web page."
+      },
+      {
+       "id": "S2",
+       "title": "Simulated example source 2",
+       "url": "https://example.com/simulated/ad90e9a7/2",
+       "excerpt": "Simulated example excerpt 2. This is not a real web page."
+      },
+      {
+       "id": "S3",
+       "title": "Simulated example source 3",
+       "url": "https://example.com/simulated/ad90e9a7/3",
+       "excerpt": "Simulated example excerpt 3. This is not a real web page."
+      },
+      {
+       "id": "S4",
+       "title": "Simulated example source 1",
+       "url": "https://example.com/simulated/963b456d/1",
+       "excerpt": "Simulated example excerpt 1. This is not a real web page."
+      },
+      {
+       "id": "S5",
+       "title": "Simulated example source 2",
+       "url": "https://example.com/simulated/963b456d/2",
+       "excerpt": "Simulated example excerpt 2. This is not a real web page."
+      },
+      {
+       "id": "S6",
+       "title": "Simulated example source 3",
+       "url": "https://example.com/simulated/963b456d/3",
+       "excerpt": "Simulated example excerpt 3. This is not a real web page."
+      }
+     ]
+    },
+    "competitor_analysis": {
+     "competitors": [
+      {
+       "name": "Example Competitor A (simulated, not a real company)",
+       "offering": "Simulated example: a general listing site.",
+       "strengths": [
+        "Simulated example: many listings"
+       ],
+       "gaps": [
+        "Simulated example: weak matching"
+       ],
+       "evidence": [
+        "S11"
+       ]
+      },
+      {
+       "name": "Example Competitor B (simulated, not a real company)",
+       "offering": "Simulated example: a community message board.",
+       "strengths": [
+        "Simulated example: trusted by its members"
+       ],
+       "gaps": [
+        "Simulated example: no tracking"
+       ],
+       "evidence": [
+        "S12"
+       ]
+      }
+     ],
+     "opportunities": [
+      {
+       "statement": "Simulated example: combine matching with tracking.",
+       "evidence": [
+        "S11"
+       ]
+      }
+     ],
+     "sources": [
+      {
+       "id": "S11",
+       "title": "Simulated example source 1",
+       "url": "https://example.com/simulated/149f1149/1",
+       "excerpt": "Simulated example excerpt 1. This is not a real web page."
+      },
+      {
+       "id": "S12",
+       "title": "Simulated example source 2",
+       "url": "https://example.com/simulated/149f1149/2",
+       "excerpt": "Simulated example excerpt 2. This is not a real web page."
+      },
+      {
+       "id": "S13",
+       "title": "Simulated example source 3",
+       "url": "https://example.com/simulated/149f1149/3",
+       "excerpt": "Simulated example excerpt 3. This is not a real web page."
+      },
+      {
+       "id": "S14",
+       "title": "Simulated example source 1",
+       "url": "https://example.com/simulated/3ed66cf7/1",
+       "excerpt": "Simulated example excerpt 1. This is not a real web page."
+      },
+      {
+       "id": "S15",
+       "title": "Simulated example source 2",
+       "url": "https://example.com/simulated/3ed66cf7/2",
+       "excerpt": "Simulated example excerpt 2. This is not a real web page."
+      },
+      {
+       "id": "S16",
+       "title": "Simulated example source 3",
+       "url": "https://example.com/simulated/3ed66cf7/3",
+       "excerpt": "Simulated example excerpt 3. This is not a real web page."
+      }
+     ]
+    },
+    "product_manager_requirements": {
+     "requirements": [
+      {
+       "id": "R1",
+       "title": "Create a profile",
+       "description": "Simulated example: The user records skills and interests.",
+       "evidence": [
+        "S3"
+       ]
+      },
+      {
+       "id": "R2",
+       "title": "Find matching options",
+       "description": "Simulated example: Options are listed in order of fit with the profile.",
+       "evidence": [
+        "S1",
+        "S2"
+       ]
+      },
+      {
+       "id": "R3",
+       "title": "Explain each match",
+       "description": "Simulated example: Each option shows why it was suggested.",
+       "evidence": [
+        "S3"
+       ]
+      },
+      {
+       "id": "R4",
+       "title": "Track progress",
+       "description": "Simulated example: The user marks what they saved and applied to.",
+       "evidence": []
+      }
+     ]
+    },
+    "user_experience": {
+     "journeys": [
+      {
+       "name": "Simulated example: first visit",
+       "steps": [
+        "Create a profile",
+        "Read the suggested options",
+        "Save one"
+       ]
+      }
+     ],
+     "screens": [
+      {
+       "name": "Screen for R1",
+       "purpose": "Simulated example: supports R1.",
+       "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+       "requirement_ids": [
+        "R1"
+       ]
+      },
+      {
+       "name": "Screen for R2",
+       "purpose": "Simulated example: supports R2.",
+       "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+       "requirement_ids": [
+        "R2"
+       ]
+      },
+      {
+       "name": "Screen for R3",
+       "purpose": "Simulated example: supports R3.",
+       "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+       "requirement_ids": [
+        "R3"
+       ]
+      },
+      {
+       "name": "Screen for R4",
+       "purpose": "Simulated example: supports R4.",
+       "wireframe": "+----------------------+\n| Heading              |\n| List of items        |\n| [ Main button ]      |\n+----------------------+",
+       "requirement_ids": [
+        "R4"
+       ]
+      }
+     ],
+     "requirements_without_screen": []
+    },
+    "technical_architect": {
+     "components": [
+      {
+       "name": "Web application",
+       "responsibility": "Simulated example: screens and sign in.",
+       "requirement_ids": [
+        "R1",
+        "R2",
+        "R3",
+        "R4"
+       ]
+      },
+      {
+       "name": "Matching service",
+       "responsibility": "Simulated example: orders options by fit.",
+       "requirement_ids": [
+        "R2",
+        "R3"
+       ]
+      }
+     ],
+     "stack": [
+      {
+       "layer": "Front end",
+       "choice": "React",
+       "reason": "Simulated example: widely known."
+      },
+      {
+       "layer": "Back end",
+       "choice": "Python and FastAPI",
+       "reason": "Simulated example: quick to build."
+      },
+      {
+       "layer": "Database",
+       "choice": "PostgreSQL",
+       "reason": "Simulated example: reliable and free."
+      }
+     ],
+     "data_model": [
+      {
+       "name": "User",
+       "fields": [
+        "name",
+        "skills",
+        "interests"
+       ]
+      },
+      {
+       "name": "Option",
+       "fields": [
+        "title",
+        "requirements",
+        "closing date"
+       ]
+      }
+     ],
+     "risks": [
+      {
+       "risk": "Simulated example: too few options at launch.",
+       "mitigation": "Start with one city."
+      }
+     ],
+     "efforts": [
+      {
+       "requirement_id": "R1",
+       "person_weeks": 2.0,
+       "depends_on": []
+      },
+      {
+       "requirement_id": "R2",
+       "person_weeks": 3.0,
+       "depends_on": [
+        "R1"
+       ]
+      },
+      {
+       "requirement_id": "R3",
+       "person_weeks": 1.5,
+       "depends_on": [
+        "R2"
+       ]
+      },
+      {
+       "requirement_id": "R4",
+       "person_weeks": 1.0,
+       "depends_on": [
+        "R1"
+       ]
+      }
+     ]
+    },
+    "prioritisation": {
+     "estimates": [
+      {
+       "requirement_id": "R1",
+       "reach": 800,
+       "impact": 2.0,
+       "confidence": 0.8,
+       "reason": "Simulated example: illustrative numbers only."
+      },
+      {
+       "requirement_id": "R2",
+       "reach": 700,
+       "impact": 3.0,
+       "confidence": 0.8,
+       "reason": "Simulated example: illustrative numbers only."
+      },
+      {
+       "requirement_id": "R3",
+       "reach": 600,
+       "impact": 1.0,
+       "confidence": 0.5,
+       "reason": "Simulated example: illustrative numbers only."
+      },
+      {
+       "requirement_id": "R4",
+       "reach": 400,
+       "impact": 1.0,
+       "confidence": 0.5,
+       "reason": "Simulated example: illustrative numbers only."
+      }
+     ],
+     "table": [
+      {
+       "requirement_id": "R1",
+       "title": "Create a profile",
+       "reach": 800,
+       "impact": 2.0,
+       "confidence": 0.8,
+       "effort": 2.0,
+       "score": 640.0,
+       "rank": 1,
+       "phase": 1,
+       "depends_on": []
+      },
+      {
+       "requirement_id": "R2",
+       "title": "Find matching options",
+       "reach": 700,
+       "impact": 3.0,
+       "confidence": 0.8,
+       "effort": 3.0,
+       "score": 560.0,
+       "rank": 2,
+       "phase": 1,
+       "depends_on": [
+        "R1"
+       ]
+      },
+      {
+       "requirement_id": "R3",
+       "title": "Explain each match",
+       "reach": 600,
+       "impact": 1.0,
+       "confidence": 0.5,
+       "effort": 1.5,
+       "score": 200.0,
+       "rank": 3,
+       "phase": 2,
+       "depends_on": [
+        "R2"
+       ]
+      },
+      {
+       "requirement_id": "R4",
+       "title": "Track progress",
+       "reach": 400,
+       "impact": 1.0,
+       "confidence": 0.5,
+       "effort": 1.0,
+       "score": 200.0,
+       "rank": 4,
+       "phase": 3,
+       "depends_on": [
+        "R1"
+       ]
+      }
+     ]
+    }
+   }
+  },
+  "simulated": true
+ }
+]

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>ProductCrew: from one line to a development plan</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='5' width='6' height='6' fill='%230a5c66'/%3E%3Ccircle cx='12' cy='8' r='3' fill='%230a5c66'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="brand">ProductCrew</p>
+    <button type="button" id="example-button" class="button quiet">View example run</button>
+  </header>
+
+  <main>
+    <section class="intake">
+      <div class="intake-words">
+        <h1>Give the crew one line. Get back one development plan.</h1>
+        <p class="lede">A team of agents researches, specifies, designs, scores and reviews your idea. Every research claim is marked as backed by a source or as an assumption.</p>
+      </div>
+      <form id="idea-form" class="intake-form" novalidate>
+        <p id="mode-note" class="mode-note" hidden></p>
+        <label for="idea">Your product idea</label>
+        <textarea id="idea" rows="3" placeholder="An app that helps hostel students split shared grocery bills"></textarea>
+        <div id="code-row" class="code-row" hidden>
+          <label for="access-code">Access code</label>
+          <input type="password" id="access-code" autocomplete="off" spellcheck="false">
+        </div>
+        <div class="form-row">
+          <span id="idea-count" class="count"></span>
+          <button type="submit" id="start-button" class="button primary" disabled>Start the run</button>
+        </div>
+        <p id="form-message" class="form-message" role="alert" hidden></p>
+        <p class="note">On the Gemini free tier, Google may use what you send to improve its products. Do not enter anything private or confidential.</p>
+        <p id="hosted-note" class="note" hidden>This is a hosted copy. Keep this page open during a run: closing it loses the plan. A run that takes longer than about four minutes is stopped.</p>
+      </form>
+    </section>
+
+    <div id="simulated-banner" class="banner simulated" hidden>
+      <strong>Simulated example.</strong>
+      <span>This is a saved run replayed at reading speed. Nothing in it is live model output or real research.</span>
+    </div>
+    <div id="outcome-banner" class="banner" role="alert" hidden></div>
+
+    <section class="drawing" aria-labelledby="drawing-title">
+      <div class="section-head">
+        <h2 id="drawing-title">The crew at work</h2>
+        <p id="run-status" aria-live="polite">Nothing is running. Start a run or view the example.</p>
+      </div>
+      <div id="flow" class="flow">
+        <svg id="wires" aria-hidden="true" focusable="false"></svg>
+        <div id="orchestrator" class="orchestrator">
+          <strong>Orchestrator (code, not a model)</strong>
+          <span>Sets the order, runs steps together where it can and passes results along. Steps never call each other.</span>
+        </div>
+        <ol id="columns" class="columns"></ol>
+        <p id="return-label" class="return-label">Quality Review can send work back once</p>
+      </div>
+      <ul class="legend" aria-label="Key to the diagram">
+        <li><span class="swatch shape-code"></span>Code step</li>
+        <li><span class="swatch shape-agent"></span>Agent step</li>
+        <li><span class="mark status-waiting"></span>Waiting</li>
+        <li><span class="mark status-running"></span>Running</li>
+        <li><span class="mark status-done"></span>Done</li>
+        <li><span class="mark status-reused"></span>Reused</li>
+        <li><span class="mark status-sent"></span>Sent back</li>
+      </ul>
+    </section>
+
+    <div class="work">
+      <section class="panel" aria-labelledby="output-title">
+        <h2 id="output-title">Step output</h2>
+        <div id="output"><p class="empty">Choose a step in the diagram to read what it produced.</p></div>
+      </section>
+      <div class="side">
+        <section class="panel" aria-labelledby="issues-title">
+          <h2 id="issues-title">Issues</h2>
+          <div id="issues"><p class="empty">Problems found by Quality Review appear here.</p></div>
+        </section>
+        <section class="panel" aria-labelledby="activity-title">
+          <h2 id="activity-title">Activity</h2>
+          <ol id="activity" class="activity" tabindex="0" aria-label="Activity, oldest first"></ol>
+          <p id="activity-empty" class="empty">No events yet.</p>
+        </section>
+      </div>
+    </div>
+
+    <section id="plan-section" class="plan" aria-labelledby="plan-title" hidden>
+      <div class="section-head">
+        <h2 id="plan-title">Development plan</h2>
+        <a id="download-link" class="button primary" href="" download>Download the plan</a>
+      </div>
+      <p id="plan-meta" class="plan-meta"></p>
+      <article id="plan-body" class="document"></article>
+      <div id="sources"></div>
+    </section>
+  </main>
+
+  <script src="/static/render.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
