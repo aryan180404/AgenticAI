@@ -24,8 +24,13 @@ def on_vercel() -> bool:
     return bool(os.environ.get("VERCEL", "").strip())
 
 
+def open_to_everyone() -> bool:
+    """With no ACCESS_CODE at all, anyone who opens a hosted copy may start a live run."""
+    return not os.environ.get("ACCESS_CODE", "").strip()
+
+
 def access_code() -> str:
-    """The code that allows live runs on a hosted copy, or "" when it is missing or too weak to use."""
+    """The code a hosted copy asks for, or "" when none is set or the one set is too weak to use."""
     code = os.environ.get("ACCESS_CODE", "").strip()
     usable = len(code) >= MIN_ACCESS_CODE_CHARACTERS and code.isascii() and code.isprintable()
     return code if usable else ""
@@ -87,7 +92,8 @@ def load_settings() -> Settings:
         max_requests_per_minute=_number(values, "MAX_REQUESTS_PER_MINUTE", Settings.max_requests_per_minute, 1),
         max_model_calls=_number(values, "MAX_MODEL_CALLS", Settings.max_model_calls, 1),
         max_revisions=min(1, _number(values, "MAX_REVISIONS", Settings.max_revisions, 0)),
-        memory=values.get("MEMORY", "on").strip().lower() == "on",
+        # Memory is shared by everyone who can run, so a site open to strangers keeps none.
+        memory=values.get("MEMORY", "on").strip().lower() == "on" and not (on_vercel() and open_to_everyone()),
         memory_summarise_every=_number(values, "MEMORY_SUMMARISE_EVERY", Settings.memory_summarise_every, 1),
         embedding_model=values.get("EMBEDDING_MODEL") or Settings.embedding_model,
         supabase_url=values.get("SUPABASE_URL", "").strip(),

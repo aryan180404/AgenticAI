@@ -26,7 +26,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse, Response, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
-from productcrew.config import SettingsError, access_code, load_settings, on_vercel
+from productcrew.config import SettingsError, access_code, load_settings, on_vercel, open_to_everyone
 from productcrew.contracts import GRAPH, RunEvent
 from productcrew.web import hosted as serverless
 from productcrew.web.hosted import TERMINAL_KINDS, sse as _sse
@@ -246,9 +246,8 @@ def create_app(
     run_with = runner or pipeline_runner
     hosted = on_vercel() if hosted is None else hosted
     one_at_a_time = serverless.OneAtATime()
-    if hosted and not access_code():
-        log.warning("Live runs are off: ACCESS_CODE is not set, is shorter than 12 characters or has "
-                    "unusual characters.")
+    if hosted and not access_code() and not open_to_everyone():
+        log.warning("Live runs are off: ACCESS_CODE is shorter than 12 characters or has unusual characters.")
 
     def active_run() -> Run | None:
         return next((run for run in runs.values() if not run.done), None)
@@ -293,11 +292,11 @@ def create_app(
 
     @app.get("/api/config")
     def config():
-        live = bool(access_code()) if hosted else True
+        live = open_to_everyone() or bool(access_code()) if hosted else True
         return {
             "hosted": hosted,
             "live_runs": live,
-            "access_code_required": hosted and live,
+            "access_code_required": hosted and bool(access_code()),
             "shared_memory": hosted and live and _memory_is_shared(),
             "message": "" if live else "Live runs are switched off on this site. You can watch the example run.",
         }
@@ -317,11 +316,11 @@ def create_app(
         if not hosted:
             return _error(404, "Streaming runs are used only on the hosted copy.")
         expected = access_code()
-        if not expected:
+        if not expected and not open_to_everyone():
             return _error(403, "Live runs are switched off on this site. You can watch the example run.")
         if not from_this_page(request):
             return _error(403, "This request did not come from the ProductCrew page, so it was refused.")
-        if not serverless.code_matches(request.headers.get("x-access-code", ""), expected):
+        if expected and not serverless.code_matches(request.headers.get("x-access-code", ""), expected):
             await asyncio.sleep(wrong_code_delay)
             return _error(401, "The access code is not correct.")
         idea, refusal = await _read_idea(request, max_length)

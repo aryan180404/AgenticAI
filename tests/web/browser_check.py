@@ -261,7 +261,7 @@ def main():
 
     try:
         problems = asyncio.run(check(serve(), args.screenshots, args.chrome))
-        problems += asyncio.run(check_hosted(serve("--hosted", "--access-code", CODE), serve("--hosted"),
+        problems += asyncio.run(check_hosted(serve("--hosted", "--access-code", CODE), serve("--hosted", "--access-code", "short"),
                                              args.screenshots, args.chrome))
     finally:
         for server in servers:

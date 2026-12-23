@@ -172,7 +172,7 @@ If a key is ever pushed, revoke it and create a new one. Removing the file after
 | Name | Needed for | What to put |
 |---|---|---|
 | `GOOGLE_API_KEY` | Live runs | Your key from Google AI Studio |
-| `ACCESS_CODE` | Live runs | A long random code of at least 12 ordinary letters, numbers and symbols |
+| `ACCESS_CODE` | Nothing; leave it out to let everyone run | Set it only to restrict live runs: at least 12 ordinary letters, numbers and symbols |
 | `SUPABASE_URL` | Memory (optional) | Your Supabase project address |
 | `SUPABASE_SECRET_KEY` | Memory (optional) | Your Supabase secret key |
 
@@ -182,7 +182,8 @@ Type these values into Vercel only. Never commit them. One way to make an access
 
 **How the hosted copy differs**
 
-- Without a usable `ACCESS_CODE`, live runs are off and visitors can only watch the example run. With one, the page shows an access code box.
+- Without an `ACCESS_CODE`, anyone who opens the site can start a live run using your Gemini quota, and memory is off so that one visitor's idea is never shown to another.
+- With a code, the page shows an access code box and memory works. A code shorter than 12 characters switches live runs off.
 - Everyone who has the code spends your free tier quota. With memory on, they may also see earlier ideas. A wrong code is answered slowly, but there is no shared count of guesses, so use a long code.
 - The limits on starting runs and on one run at a time apply to each server instance separately, not to the whole site.
 - A run happens inside one request. Closing or reloading the page loses the plan. The run may carry on and use your quota for up to about four minutes.

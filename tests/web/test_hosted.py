@@ -116,7 +116,7 @@ class HostedTest(unittest.TestCase):
     # ---------- who may start a live run ----------
 
     def test_without_a_usable_code_only_the_example_works(self):
-        for values in ({}, {"ACCESS_CODE": ""}, {"ACCESS_CODE": "short"}, {"ACCESS_CODE": "x" * 11}):
+        for values in ({"ACCESS_CODE": "short"}, {"ACCESS_CODE": "x" * 11}):
             with environment(VERCEL="1", **values):
                 client = self.client()
                 state = client.get("/api/config").json()
@@ -126,6 +126,18 @@ class HostedTest(unittest.TestCase):
                 response = self.stream(client, headers={"origin": BASE, "x-access-code": values.get("ACCESS_CODE", "")})
                 self.assertEqual(response.status_code, 403)
                 self.assertEqual(client.get("/api/example/events").status_code, 200)
+
+    def test_without_any_code_everyone_may_run_and_nothing_is_remembered(self):
+        for values in ({}, {"ACCESS_CODE": ""}):
+            with environment(VERCEL="1", SUPABASE_URL="https://example.supabase.co",
+                             SUPABASE_SECRET_KEY="sb_secret_TEST_ONLY", **values):
+                client = self.client()
+                state = client.get("/api/config").json()
+                self.assertEqual((state["live_runs"], state["access_code_required"], state["shared_memory"]),
+                                 (True, False, False), values)
+                self.assertFalse(config.load_settings().memory)
+                self.assertEqual(self.stream(client, headers={"origin": BASE}).status_code, 200)
+                self.assertEqual(self.stream(client, headers={}).status_code, 403)  # not from this page
 
     def test_the_code_is_required_and_a_wrong_one_is_slowed(self):
         with environment(VERCEL="1", ACCESS_CODE=CODE):
@@ -336,7 +348,7 @@ class DeploymentFilesTest(unittest.TestCase):
         code = ("import app, fastapi; from fastapi.testclient import TestClient;"
                 "assert isinstance(app.app, fastapi.FastAPI);"
                 "r = TestClient(app.app, base_url='https://x.vercel.app').get('/api/config').json();"
-                "assert r['hosted'] and not r['live_runs'], r")
+                "assert r['hosted'] and r['live_runs'] and not r['access_code_required'], r")
         env = {**os.environ, "VERCEL": "1", "ACCESS_CODE": ""}
         subprocess.run([sys.executable, "-c", code], cwd=ROOT, env=env, check=True)
 
